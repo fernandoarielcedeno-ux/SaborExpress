@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" width="680" height="200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7a18"/>
+      <stop offset="0.55" stop-color="#ff4d2d"/>
+      <stop offset="1" stop-color="#e01f54"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Burbuja de chat -->
+  <g transform="translate(20,28)">
+    <rect x="0" y="0" rx="34" ry="34" width="148" height="120" fill="url(#g)"/>
+    <polygon points="34,118 34,150 70,118" fill="url(#g)"/>
+    <!-- Tenedor -->
+    <g stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none">
+      <line x1="50" y1="32" x2="50" y2="62"/>
+      <line x1="62" y1="32" x2="62" y2="62"/>
+      <line x1="56" y1="62" x2="56" y2="96"/>
+      <path d="M50 32 Q56 22 62 32"/>
+    </g>
+    <!-- Cuchara -->
+    <g stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none">
+      <ellipse cx="98" cy="44" rx="13" ry="18" stroke="#fff" stroke-width="7" fill="none"/>
+      <line x1="98" y1="62" x2="98" y2="96"/>
+    </g>
+  </g>
+
+  <!-- Texto -->
+  <text x="195" y="92" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" fill="#1f2933">Sabor<tspan fill="#ff4d2d">Express</tspan></text>
+  <text x="197" y="124" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" fill="#52606d" letter-spacing="2">PIDE · ESCANEA · DISFRUTA</text>
+</svg>

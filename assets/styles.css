@@ -1,0 +1,123 @@
+/* ================================================================
+   SaborExpress — Premium Dark Theme
+   ================================================================ */
+
+/* ── Fuente global ── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+html, body, .stApp {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+/* ── Fondo principal ── */
+.stApp {
+    background: #0E0E0E !important;
+}
+
+/* ── Barra superior del chat ── */
+.barra-chat {
+    background: linear-gradient(135deg, #FF7A18 0%, #FF4D2D 60%, #E8292A 100%);
+    color: #fff;
+    padding: 14px 20px;
+    border-radius: 14px 14px 0 0;
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin-bottom: 0;
+    letter-spacing: 0.4px;
+    box-shadow: 0 6px 24px rgba(255, 77, 45, 0.35);
+}
+
+/* ── Burbujas del chat ── */
+.burbuja-cliente {
+    background: linear-gradient(135deg, #FF7A18, #FF4D2D);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 18px 18px 4px 18px;
+    margin: 6px 0 6px auto;
+    max-width: 74%;
+    width: fit-content;
+    box-shadow: 0 3px 12px rgba(255, 77, 45, 0.28);
+    white-space: pre-wrap;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    font-weight: 450;
+}
+
+.burbuja-bot {
+    background: #1C1C1C;
+    color: #F0EDE8;
+    padding: 10px 16px;
+    border-radius: 18px 18px 18px 4px;
+    margin: 6px auto 6px 0;
+    max-width: 74%;
+    width: fit-content;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    white-space: pre-wrap;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    border: 1px solid #2D2D2D;
+}
+
+/* ── Tarjetas de módulo en home ── */
+.modulo-card {
+    background: #181818;
+    border: 1px solid #252525;
+    border-radius: 16px;
+    padding: 24px 20px;
+    margin-bottom: 16px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.modulo-card:hover {
+    border-color: #FF4D2D;
+    box-shadow: 0 4px 20px rgba(255, 77, 45, 0.15);
+}
+
+.modulo-card h4 {
+    color: #F0EDE8;
+    font-weight: 700;
+    font-size: 1rem;
+    margin: 0 0 8px;
+    letter-spacing: 0.3px;
+}
+
+.modulo-card p {
+    color: #888;
+    font-size: 0.88rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* ── Badge de estado en cocina ── */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+.badge-recibido  { background:#2D2006; color:#F5A623; border:1px solid #F5A623; }
+.badge-cocina    { background:#0D2B1F; color:#27AE60; border:1px solid #27AE60; }
+.badge-camino    { background:#0D1A2B; color:#3B9EE8; border:1px solid #3B9EE8; }
+.badge-entregado { background:#1A1A1A; color:#888;    border:1px solid #333; }
+
+/* ── Hero del home ── */
+.hero-tagline {
+    color: #666;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 6px 0 32px;
+}
+
+/* ── Divisor de color ── */
+.divider-accent {
+    height: 2px;
+    background: linear-gradient(90deg, #FF7A18, #FF4D2D, transparent);
+    border: none;
+    margin: 28px 0;
+    border-radius: 2px;
+}
